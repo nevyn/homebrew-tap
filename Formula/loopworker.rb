@@ -1,8 +1,8 @@
 class Loopworker < Formula
   desc "Claims cards from a backlog and runs one claude worker per card"
   homepage "https://github.com/KojaWorks/KojaLoopWorker"
-  url "https://github.com/KojaWorks/KojaLoopWorker/releases/download/v0.6.7/loopworker-0.6.7-macos-universal.tar.gz"
-  sha256 "e58a461a0b47b1b0629573f5507f3f403ce4c944e485bcbf709047d746bbb09f"
+  url "https://github.com/KojaWorks/KojaLoopWorker/releases/download/v0.7.0/loopworker-0.7.0-macos-universal.tar.gz"
+  sha256 "aa301f2da96903ab046bf8a239112707cee72aa26c3a43927fed4727d3e20661"
 
   depends_on macos: :sonoma
   depends_on "tmux"
