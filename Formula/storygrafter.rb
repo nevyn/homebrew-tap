@@ -1,8 +1,8 @@
 class Storygrafter < Formula
   desc "Review guides: the story of a code change, told next to every changed line"
   homepage "https://github.com/nevyn/StoryGrafter"
-  url "https://github.com/nevyn/StoryGrafter/releases/download/v0.4.0/storygrafter-0.4.0-macos-universal.tar.gz"
-  sha256 "3f1e7f5baed8efa3f60cc3d20afd296635364bc1e556757e14f9643bc95979b8"
+  url "https://github.com/nevyn/StoryGrafter/releases/download/v0.4.1/storygrafter-0.4.1-macos-universal.tar.gz"
+  sha256 "eeef3fb51f39eba01e5c75d5791d57a9acd72bd7def40df251760bf918ebae44"
   license "MIT"
 
   depends_on macos: :sonoma
